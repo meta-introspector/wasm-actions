@@ -1,0 +1,19 @@
+[package]
+name = "matrix2pipelight"
+version = "0.1.0"
+edition = "2024"
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/meta-introspector/wasm-actions"
+authors = ["Kuya KOHARA (oakcask) <kuya.kohara@gmail.com>"]
+keywords = ["wasm", "github", "pipelight", "nix"]
+categories = ["command-line-tools", "wasm"]
+description = "Generate pipelight manifests from a Nix flake's githubActions matrix"
+
+[dependencies]
+serde = { workspace = true, features = ["derive"] }
+serde_json = { workspace = true }
+
+[dev-dependencies]
+serde_json = { workspace = true }
+tempfile = { workspace = true }
+yaml-rust = { workspace = true }

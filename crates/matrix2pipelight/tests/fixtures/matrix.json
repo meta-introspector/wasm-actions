@@ -1,0 +1,44 @@
+{
+  "include": [
+    {
+      "name": "build",
+      "system": "x86_64-linux",
+      "attr": "githubActions.checks.x86_64-linux.build"
+    },
+    {
+      "name": "test",
+      "system": "x86_64-linux",
+      "attr": "githubActions.checks.x86_64-linux.test"
+    },
+    {
+      "name": "build",
+      "system": "x86_64-darwin",
+      "attr": "githubActions.checks.x86_64-darwin.build"
+    },
+    {
+      "name": "test",
+      "system": "x86_64-darwin",
+      "attr": "githubActions.checks.x86_64-darwin.test"
+    },
+    {
+      "name": "build",
+      "system": "aarch64-darwin",
+      "attr": "githubActions.checks.aarch64-darwin.build"
+    },
+    {
+      "name": "test",
+      "system": "aarch64-darwin",
+      "attr": "githubActions.checks.aarch64-darwin.test"
+    },
+    {
+      "name": "build",
+      "system": "aarch64-linux",
+      "attr": "githubActions.checks.aarch64-linux.build"
+    },
+    {
+      "name": "test",
+      "system": "aarch64-linux",
+      "attr": "githubActions.checks.aarch64-linux.test"
+    }
+  ]
+}

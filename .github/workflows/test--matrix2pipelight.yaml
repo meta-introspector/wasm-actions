@@ -1,0 +1,26 @@
+name: test / matrix2pipelight
+
+on:
+  pull_request:
+    paths:
+      - .github/workflows/test--matrix2pipelight.yaml
+      - Cargo.lock
+      - Cargo.toml
+      - rust-toolchain.toml
+      - crates/matrix2pipelight/**
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions-rust-lang/setup-rust-toolchain@3f76200202540b8520e0c156f4476e06c333d410 # v2
+      - run: cargo --locked test -p matrix2pipelight
+
+  wasm:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+      - uses: actions-rust-lang/setup-rust-toolchain@3f76200202540b8520e0c156f4476e06c333d410 # v2
+      - run: rustup target add wasm32-unknown-unknown
+      - run: cargo check --locked --target wasm32-unknown-unknown -p matrix2pipelight --lib

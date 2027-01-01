@@ -1,6 +1,7 @@
 [workspace]
 resolver = "3"
 members = [
+    "crates/matrix2pipelight",
     "crates/wasm-actions",
     "crates/wasm-actions-build",
     "crates/wasm-actions-core",
